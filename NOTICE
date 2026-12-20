@@ -3,7 +3,7 @@ QUASAR — dsh-quasar-theme — third-party notices
 
 This package redistributes two third-party font files. They keep their own
 licence; nothing here is relicensed as MIT. Everything else in the package is our
-own work, MIT, and no third-party artwork ships — see section 2 for the single
+own work, generally MITNC-1.0, and no third-party artwork ships — see section 2 for the single
 image that does.
 
 
@@ -39,7 +39,7 @@ allowed. The full text is in the two files named above.
 -----------------------------------------------
 
 The ink black hole the sidebar draws, 1254x1254, was supplied for this theme and
-is redistributed here under the MIT licence in LICENSE section 1. It is not
+is redistributed here under its unchanged MIT licence in LICENSE-BRAND-MIT.txt. It is not
 character artwork, it is not derived from anyone else's picture, and it names no
 third party.
 
