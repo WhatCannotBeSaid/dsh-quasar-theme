@@ -1,6 +1,6 @@
 # QUASAR — dsh-quasar-theme
 
-[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](#licence)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 English | [中文](README.zh.md)
 
@@ -215,7 +215,7 @@ build/wallpapers.json the TRACKED wallpaper manifest — empty in this repositor
 tools/                build, self-check, token audit, tests
 docs/                 design log, recon, audits, render reports
 NOTICE                upstream licences and third-party credits
-LICENSE               MIT, plus the font carve-out
+LICENSE               MITNC-1.0, with separate font and brand-mark terms
 ```
 
 `client.js` is generated from `src/` and carries a banner saying so. Edit `src/`
@@ -254,13 +254,13 @@ for limitations and rollback.
 
 ## Licence
 
-**MIT**, with one carve-out for the two font files. Nothing in the package is
+**MITNC-1.0** for original code and docs; the fonts and brand mark keep their existing terms. Nothing in the package is
 non-commercial, and no third-party artwork ships — the only image is the brand
 mark drawn for this theme.
 
 | Part | Licence | What it asks of you |
 |---|---|---|
-| Everything else — `index.js`, `src/`, `tools/`, `client.js`, `docs/`, both READMEs, `build/*.json`, the brand mark | MIT | Keep the copyright and licence notice. Commercial use is fine. |
+| Everything else — `index.js`, `src/`, `tools/`, `client.js`, `docs/`, both READMEs, `build/*.json` | MITNC-1.0 | Keep the copyright and licence notice. Commercial use is fine. |
 | Fonts — `build/cinzel-latin-700.woff2`, `build/eb-garamond-latin-500.woff2` | SIL OFL 1.1 | Keep the licence with the font, and do not sell the fonts on their own. The texts ship beside them as `build/cinzel-OFL.txt` and `build/eb-garamond-OFL.txt`. |
 
 Full terms: [LICENSE](LICENSE). Per-file credits: [NOTICE](NOTICE).

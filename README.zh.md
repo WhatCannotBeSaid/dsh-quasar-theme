@@ -1,6 +1,6 @@
 # QUASAR —— dsh-quasar-theme
 
-[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](#许可)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [English](README.md) | 中文
 
@@ -142,7 +142,7 @@ build/wallpapers.json 被跟踪的壁纸清单 —— 本仓库里为空
 tools/                构建、自检、令牌审计、测试
 docs/                 设计日志、勘察、审计、渲染报告
 NOTICE                上游许可与第三方署名
-LICENSE               MIT，另加字体的例外条款
+LICENSE               MITNC-1.0，字体和品牌标另有许可
 ```
 
 `client.js` 由 `src/` 生成，文件头有说明。改 `src/` 后跑 `npm run build`；两者漂移会被检查闸门拦下。
@@ -165,11 +165,11 @@ npm run verify
 
 ## 许可
 
-本包是 **MIT**，只有两款字体文件例外。包里没有任何非商业条款，也不含第三方画作——唯一的图片是为本主题绘制的品牌标。
+原创代码和文档采用 **MITNC-1.0**，字体和品牌标保留原许可。包里没有任何非商业条款，也不含第三方画作——唯一的图片是为本主题绘制的品牌标。
 
 | 部分 | 许可 | 对你的要求 |
 |---|---|---|
-| 其余全部 —— `index.js`、`src/`、`tools/`、`client.js`、`docs/`、两份 README、`build/*.json`、品牌标 | MIT | 保留版权与许可声明。可商用。 |
+| 其余全部 —— `index.js`、`src/`、`tools/`、`client.js`、`docs/`、两份 README、`build/*.json` | MITNC-1.0 | 保留版权与许可声明。可商用。 |
 | 字体 —— `build/cinzel-latin-700.woff2`、`build/eb-garamond-latin-500.woff2` | SIL OFL 1.1 | 字体随许可一起走，不得单独售卖字体；许可全文就在旁边：`build/cinzel-OFL.txt`、`build/eb-garamond-OFL.txt`。 |
 
 完整条款：[LICENSE](LICENSE)。逐文件署名：[NOTICE](NOTICE)。

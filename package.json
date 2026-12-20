@@ -13,7 +13,7 @@
     "space",
     "dsh-quasar-theme"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/WhatCannotBeSaid/dsh-quasar-theme.git"
@@ -42,6 +42,7 @@
     }
   },
   "files": [
+    "LICENSE-BRAND-MIT.txt",
     "index.js",
     "client.js",
     "cordis.patch.yml",
